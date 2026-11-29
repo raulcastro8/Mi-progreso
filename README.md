@@ -1,2 +1,2 @@
-# Mi-progreso
-Seguimiento de tareas
+# Mi Progreso
+Sube los siete archivos de la aplicación a la raíz de un repositorio público de GitHub. Settings > Pages > Deploy from a branch > main > / (root) > Save. Abre la URL publicada en Chrome Android e instala desde el menú. Abre una vez con conexión para descargar los recursos; después prueba el modo avión. Los datos se guardan en localStorage, no en GitHub. Exporta copias desde Ajustes. Los recordatorios requieren permiso y que la aplicación esté activa; no hay servidor push. Editar la recurrencia de una tarea modifica también su calendario histórico. Las tareas mensuales se omiten en meses sin el día elegido. No se ha probado en un dispositivo Android real.
